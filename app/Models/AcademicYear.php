@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
-#[Fillable('name', 'semester', 'is_active')]
+#[Fillable(['name', 'semester', 'is_active'])]
 class AcademicYear extends Model
 {
     use HasFactory;
